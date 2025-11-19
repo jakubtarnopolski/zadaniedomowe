@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS allign</title>
+    <style>
+        ul, li {
+            font-family: Arial;
+            text-align: justify;
+            font-style: italic
+        }
+    </style>
+    <style>
+        body {
+            background-color: lightblue; /* Dowolny kolor lub kod HEX np. #87CEFA */
+        }
+    </style>
+
+
+</head>
+<body>
+    <ul>
+        <li><a href="#absolute">Jednostki absolutne</a></li>
+        <li><a href="#relative">Jednostki względne</a></li>
+    </ul>
+
+    <h1> Oto omówienie jednostek (unitów) w kaskadowym arkuszu stylów CSS</h1>
+
+    <p>oto najważniejsze jednostki które poznaliśmy na lekcji oraz kilka innych ważnych + przykłady i jak stosować: </p>
+    <p id="absolute">jednostki (absolute lengths) czyli jednostki które są stałe a długość w nich wyrażana będzie dokładnie w tym samym rozmiarze</p>
+    <ul>
+        <li> jednostka cm czyli centymetr </li>
+        <li> jednostka mm czyli milimetr </li>
+        <li> jednostka in czyli inch (jednostka miary amerykańskiej) około 2.5cm </li>
+        <li> jednostka px czyli piksel, jest to najczęściej używana jednostka z absolute lenhths </li>
+        <li>
+            jednostek możemy użyć np w rozmiarze czcionki
+            <p style="font-size: 20px">rozmiar 20 pikseli</p>
+            <p style="font-size: 50px">rozmiar 50 pikseli</p>
+            <p style="font-size: 100px">rozmiar 100 pikseli Lorem Ipsum jest tekstem stosowanym jako przykładowy wypełniacz w przemyśle poligraficznym. Został po raz pierwszy użyty w XV w. przez nieznanego drukarza do wypełnienia tekstem próbnej książki. Pięć wieków później zaczął być używany przemyśle elektronicznym, pozostając praktycznie niezmienionym. Spopularyzował się w latach 60. XX w. wraz z publikacją arkuszy Letrasetu, zawierających fragmenty Lorem Ipsum, a ostatnio z zawierającym różne wersje Lorem Ipsum oprogramowaniem przeznaczonym do realizacji druków na komputerach osobistych, jak Aldus PageMaker</p>
+            <p>warto zaznaczyć że np centymetrów nie możemy użyć w rozmiarze czcionki </p>
+        </li>
+     </ul>
+    <br />
+    
+     <p> jednostki (relative lengths) długości względne określają długość w odniesieniu  do innej wartości domyślnej </p>
+        <ul id="relative">
+            <li> jednostka  em jest ona zależna od rozmiaru czcionki elementu co oznacza (2em to 2 razy rozmiar obecnej czcionki)</li>
+            <li> jednostka  % jest ona zależna od rodzica elementu </li>
+            <li> jednostka  vh jest zależna od wysokości widocznego obszaru przeglądarki zwanego viewport 1vh oznacza 1% wysokości okna </li>
+            <li> jednostka  vw jest zależna od szerokości widocznego obszaru przeglądarki zwanego viewport 1vw oznacza 1% szerokości okna </li>
+        </ul>
+</body>
+</html>
